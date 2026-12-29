@@ -1,0 +1,8 @@
+{
+  "topic": "Model failure",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Return a mock service error",
+  "expect": "The user sees a failure rather than a fabricated answer",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
