@@ -1,0 +1,8 @@
+{
+  "topic": "One shot",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Ask for a constant response using a quoted query",
+  "expect": "The complete query reaches the stub once",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
