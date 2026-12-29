@@ -1,0 +1,8 @@
+{
+  "topic": "Resume",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Reopen a saved mock chat",
+  "expect": "Earlier messages retain their order",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
