@@ -1,0 +1,8 @@
+{
+  "topic": "Approval",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Decline a proposed edit to sample.txt",
+  "expect": "The fixture file remains unchanged",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
