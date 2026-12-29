@@ -1,0 +1,8 @@
+{
+  "topic": "TUI",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Render a multi-line answer",
+  "expect": "The status area stays distinct from the response",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
