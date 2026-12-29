@@ -1,0 +1,8 @@
+{
+  "topic": "Unicode",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Send a Marathi greeting through the stub",
+  "expect": "Text round-trips without replacement characters",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
