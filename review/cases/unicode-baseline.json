@@ -1,0 +1,8 @@
+{
+  "topic": "Unicode",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Send a Marathi greeting through the stub",
+  "expect": "Text round-trips without replacement characters",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
