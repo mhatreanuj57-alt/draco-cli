@@ -1,0 +1,8 @@
+{
+  "topic": "Approval",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Decline a proposed edit to sample.txt",
+  "expect": "The fixture file remains unchanged",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
