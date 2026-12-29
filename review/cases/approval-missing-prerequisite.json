@@ -1,0 +1,8 @@
+{
+  "topic": "Approval",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Decline a proposed edit to sample.txt",
+  "expect": "The fixture file remains unchanged",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
