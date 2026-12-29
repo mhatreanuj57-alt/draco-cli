@@ -1,0 +1,8 @@
+{
+  "topic": "REPL",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Enter two related prompts",
+  "expect": "The second turn uses the correct session",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
