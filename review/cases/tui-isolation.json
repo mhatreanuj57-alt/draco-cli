@@ -1,0 +1,8 @@
+{
+  "topic": "TUI",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Render a multi-line answer",
+  "expect": "The status area stays distinct from the response",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
