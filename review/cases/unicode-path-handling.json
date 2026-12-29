@@ -1,0 +1,8 @@
+{
+  "topic": "Unicode",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Send a Marathi greeting through the stub",
+  "expect": "Text round-trips without replacement characters",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
