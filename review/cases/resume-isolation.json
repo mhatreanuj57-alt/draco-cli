@@ -1,0 +1,8 @@
+{
+  "topic": "Resume",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Reopen a saved mock chat",
+  "expect": "Earlier messages retain their order",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
