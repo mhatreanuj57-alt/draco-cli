@@ -1,0 +1,8 @@
+{
+  "topic": "Unicode",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Send a Marathi greeting through the stub",
+  "expect": "Text round-trips without replacement characters",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
