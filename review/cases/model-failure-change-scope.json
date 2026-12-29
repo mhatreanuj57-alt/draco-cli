@@ -1,0 +1,8 @@
+{
+  "topic": "Model failure",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Return a mock service error",
+  "expect": "The user sees a failure rather than a fabricated answer",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
