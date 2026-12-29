@@ -1,0 +1,8 @@
+{
+  "topic": "Resume",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Reopen a saved mock chat",
+  "expect": "Earlier messages retain their order",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
