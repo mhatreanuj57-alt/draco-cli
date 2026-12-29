@@ -1,0 +1,8 @@
+{
+  "topic": "TUI",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Render a multi-line answer",
+  "expect": "The status area stays distinct from the response",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
