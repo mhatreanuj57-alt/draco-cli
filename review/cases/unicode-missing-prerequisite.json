@@ -1,0 +1,8 @@
+{
+  "topic": "Unicode",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Send a Marathi greeting through the stub",
+  "expect": "Text round-trips without replacement characters",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
