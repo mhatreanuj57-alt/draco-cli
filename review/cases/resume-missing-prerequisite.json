@@ -1,0 +1,8 @@
+{
+  "topic": "Resume",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Reopen a saved mock chat",
+  "expect": "Earlier messages retain their order",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
