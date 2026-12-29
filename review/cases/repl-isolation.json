@@ -1,0 +1,8 @@
+{
+  "topic": "REPL",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Enter two related prompts",
+  "expect": "The second turn uses the correct session",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
