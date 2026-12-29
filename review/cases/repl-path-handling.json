@@ -1,0 +1,8 @@
+{
+  "topic": "REPL",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Enter two related prompts",
+  "expect": "The second turn uses the correct session",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
