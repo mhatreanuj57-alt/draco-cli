@@ -1,0 +1,8 @@
+{
+  "topic": "Resume",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Reopen a saved mock chat",
+  "expect": "Earlier messages retain their order",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
