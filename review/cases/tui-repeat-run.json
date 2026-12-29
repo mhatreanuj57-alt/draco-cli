@@ -1,0 +1,8 @@
+{
+  "topic": "TUI",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Render a multi-line answer",
+  "expect": "The status area stays distinct from the response",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
