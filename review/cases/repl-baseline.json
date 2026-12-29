@@ -1,0 +1,8 @@
+{
+  "topic": "REPL",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Enter two related prompts",
+  "expect": "The second turn uses the correct session",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
