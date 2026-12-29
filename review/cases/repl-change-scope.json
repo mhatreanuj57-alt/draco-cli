@@ -1,0 +1,8 @@
+{
+  "topic": "REPL",
+  "setup": "Offline terminal fixture with a mock model and isolated configuration",
+  "exercise": "Enter two related prompts",
+  "expect": "The second turn uses the correct session",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
