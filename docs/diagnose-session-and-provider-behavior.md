@@ -17,3 +17,9 @@ Check that the restored transcript contains the marker exactly once before sendi
 Use two stub model identifiers and pass one explicitly with the model option.
 
 Inspect the request captured by the stub. Compare the requested model with the TUI label.
+
+## Rehearse interrupted streaming
+
+Stop the stub provider halfway through a response and reopen the session.
+
+Look for an interrupted state. Compare saved text with the last visible fragment before retrying.
