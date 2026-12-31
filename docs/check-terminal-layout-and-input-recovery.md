@@ -23,3 +23,9 @@ Compare the final text with the concatenated fragments. Look for repeated words 
 Shrink the terminal until the sidebar competes with the chat pane. Restore the original size.
 
 Verify the session label and tool indicators return without obscuring the prompt.
+
+## Check terminal cleanup
+
+Exit a local test session normally and type a short command in the parent shell.
+
+Verify the cursor is visible, input echoes and the shell prompt appears on its own line.
