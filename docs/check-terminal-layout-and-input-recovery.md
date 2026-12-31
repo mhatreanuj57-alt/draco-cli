@@ -17,3 +17,9 @@ Check the marker lands once at the intended position and the surrounding charact
 Use a stub provider that emits a long response in small fragments.
 
 Compare the final text with the concatenated fragments. Look for repeated words near redraw boundaries.
+
+## Check sidebar recovery
+
+Shrink the terminal until the sidebar competes with the chat pane. Restore the original size.
+
+Verify the session label and tool indicators return without obscuring the prompt.
