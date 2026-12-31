@@ -11,3 +11,9 @@ Check the text and cursor position. Resizing should not submit the prompt.
 Type enough characters to wrap twice. Move left across a line boundary and insert a marker.
 
 Check the marker lands once at the intended position and the surrounding characters survive.
+
+## Review streamed output alignment
+
+Use a stub provider that emits a long response in small fragments.
+
+Compare the final text with the concatenated fragments. Look for repeated words near redraw boundaries.
