@@ -23,3 +23,9 @@ Inspect the request captured by the stub. Compare the requested model with the T
 Stop the stub provider halfway through a response and reopen the session.
 
 Look for an interrupted state. Compare saved text with the last visible fragment before retrying.
+
+## Isolate an unavailable MCP service
+
+Configure a disposable test profile with one unavailable local service and a working stub provider.
+
+Separate the service startup warning from the provider response when reporting the issue.
